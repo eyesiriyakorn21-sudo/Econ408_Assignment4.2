@@ -1,0 +1,74 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ขึ้นราคาแล้วคุ้มไหม? | Streaming Price DSS</title>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5fb;--card:#fff;--ink:#17203a;--mute:#5a6482;--line:#d8ddeb;--main:#3346c9;--good:#0f7b55;--bad:#b92f45;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#111629;--card:#1b2238;--ink:#eef0f8;--mute:#aab2cd;--line:#333c59;--main:#93a2ff;--good:#5fd3a4;--bad:#ff8fa0;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Sarabun,sans-serif}
+main{max-width:920px;margin:auto;padding:20px 14px}h1{margin:0;font-size:2rem}h2{font-size:1.15rem;margin:0 0 8px}
+section,details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;align-items:start}
+label{display:block;margin-top:10px}input[type=range]{width:100%;accent-color:var(--main)}output{float:right;font-weight:700}
+select,button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.go{background:var(--main);color:var(--card);border-color:var(--main)}
+.big{font-size:3rem;font-weight:700;line-height:1.2}.good{color:var(--good)}.bad{color:var(--bad)}.m{color:var(--mute);font-size:.9rem}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{padding:6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}
+nav button{margin-top:8px}.bar{display:flex;gap:8px;align-items:center}.bar i{height:14px;background:var(--main);border-radius:3px}.vchart{display:grid;grid-template-columns:repeat(8,minmax(52px,1fr));gap:4px;text-align:center;font-size:.8rem;overflow-x:auto;line-height:1.3}.plot{position:relative;height:170px;background:linear-gradient(var(--mute),var(--mute)) center/100% 1px no-repeat}.plot i{position:absolute;left:20%;right:20%}summary{font-weight:700;cursor:pointer}
+</style></head><body><main>
+<h1>ขึ้นราคาแล้วคุ้มไหม?</h1>
+<nav><button id="t1" class="go">ผลวิจัยของฉัน</button> <button id="t2">ลองจำลองราคา</button></nav>
+<div id="research"><section><h2>ขึ้นราคาแรงกว่า ไม่ได้แปลว่ารายได้โตเร็วกว่า</h2><p>ศึกษา Netflix และ Disney+ ช่วงปี 2022–2025 แบบพรรณนาและเปรียบเทียบกรณีศึกษา รายได้ของทั้งสองบริษัทเพิ่มทุกปี แต่รูปแบบการเติบโตต่างกัน</p></section><section><h2>กลยุทธ์ราคา 4 แบบ</h2><div class="scroll"><table><tr><th>กลยุทธ์</th><th>Netflix</th><th>Disney+</th></tr><tr><td>แพ็กเกจหลายระดับ</td><td>มี</td><td>มี</td></tr><tr><td>แพ็กเกจมีโฆษณา</td><td>เริ่ม พ.ย. 2022</td><td>เริ่ม ธ.ค. 2022</td></tr><tr><td>ปรับราคา</td><td>น้อยกว่าในเชิงสัดส่วน</td><td>แรงและถี่กว่า</td></tr><tr><td>รวมบริการ (Bundling)</td><td>รายงานไม่ได้สรุปไว้</td><td>รวมกับ Hulu และบริการอื่น</td></tr></table></div></section><section><h2>ราคาต่อเดือนในสหรัฐฯ (ดอลลาร์)</h2><div class="scroll"><table><tr><th>แพ็กเกจ</th><th>ต้นช่วง</th><th>ปลายปี 2025</th><th>เปลี่ยน</th></tr><tr><td>Netflix มีโฆษณา</td><td>6.99</td><td>7.99</td><td>+14%</td></tr><tr><td>Netflix Standard</td><td>15.49</td><td>17.99</td><td>+16%</td></tr><tr><td>Netflix Premium</td><td>19.99</td><td>24.99</td><td>+25%</td></tr><tr><td>Disney+ มีโฆษณา</td><td>7.99</td><td>11.99</td><td>+50%</td></tr><tr><td>Disney+ ไม่มีโฆษณา</td><td>7.99</td><td>18.99</td><td>+138%</td></tr></table></div></section><section><h2>อัตราเติบโตของรายได้</h2><p><b>Netflix</b></p><div class="bar"><span>2022</span><i style="width:26.0%"></i><span>6.5%</span></div><div class="bar"><span>2023</span><i style="width:26.8%"></i><span>6.7%</span></div><div class="bar"><span>2024</span><i style="width:62.4%"></i><span>15.6%</span></div><div class="bar"><span>2025</span><i style="width:63.6%"></i><span>15.9%</span></div><p><b>Disney DTC (รวม Hulu และบริการอื่น)</b></p><div class="bar"><span>2022</span><i style="width:78.0%"></i><span>19.5%</span></div><div class="bar"><span>2023</span><i style="width:42.4%"></i><span>10.6%</span></div><div class="bar"><span>2024</span><i style="width:58.0%"></i><span>14.5%</span></div><div class="bar"><span>2025</span><i style="width:32.4%"></i><span>8.1%</span></div><p>รายได้ (ล้านดอลลาร์)</p><div class="scroll"><table><tr><th>บริษัท</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th></tr><tr><td>Netflix</td><td>29,698</td><td>31,616</td><td>33,723</td><td>39,001</td><td>45,183</td></tr><tr><td>Disney DTC</td><td>15,036</td><td>17,975</td><td>19,886</td><td>22,776</td><td>24,614</td></tr></table></div><p class="m">รายได้ทั่วโลก Netflix ใช้ปีปฏิทิน Disney ใช้ปีงบประมาณ จึงไม่ควรเทียบระดับรายได้กันตรง ๆ</p></section><section><h2>บทเรียน 3 ข้อ</h2><ol><li>ราคาเป็นเพียงครึ่งหนึ่งของรายได้ อีกครึ่งคือจำนวนคนที่ยอมจ่าย สมาชิก Netflix เพิ่มจากราว 222 ล้านราย (2021) เป็นเกิน 325 ล้านราย (2025)</li><li>แพ็กเกจมีโฆษณาและการรวมบริการเป็น “ทางลง” ที่ช่วยรองรับการขึ้นราคา</li><li>รายได้โตไม่เท่ากับธุรกิจดีขึ้น Disney DTC ขาดทุนจากการดำเนินงาน 3,424 ล้านดอลลาร์ (2022) และกำไร 1,327 ล้าน (2025)</li></ol><p class="m">เป็นความสัมพันธ์เชิงพรรณนา ไม่ได้ยืนยันว่าการปรับราคาเป็นสาเหตุให้รายได้เพิ่มขึ้น</p></section></div>
+<div id="sim" hidden><section><b>เครื่องมือต่อยอดจากงานวิจัย</b> ค่าพฤติกรรมลูกค้าเป็นสมมติฐาน ไม่ใช่ผลวิจัย และไม่ใช่การพยากรณ์รายได้จริง ไม่รวม Premium และ Bundling</section>
+<p>ลองตั้งราคาค่าสมาชิกสตรีมมิงใหม่ แล้วดูว่ารายได้จากลูกค้ากลุ่มเดิมจะเพิ่มหรือลด</p>
+<p class="m">วิธีเล่น: 1) เลือกบริษัท 2) เลื่อนราคา 3) เลื่อนสมมติฐานพฤติกรรมลูกค้า 4) กดคำนวณ แล้วกดบันทึกเพื่อเทียบกับแบบอื่น</p>
+<div class="grid">
+<section><h2>ตั้งสถานการณ์</h2>
+<select id="co" aria-label="บริษัท"><option value="n">Netflix (Standard)</option><option value="d">Disney+</option></select>
+<div id="inputs"></div>
+<p><button class="go" id="run">คำนวณ</button> <button id="reset">ค่าเริ่มต้น</button></p></section>
+<section aria-live="polite"><h2>ผลลัพธ์</h2><div id="res"></div><p><button id="save">บันทึกสถานการณ์นี้</button></p></section>
+</div>
+<section><h2>ถ้าลูกค้าอ่อนไหวต่อราคาไม่เท่ากับที่คิด</h2><div class="scroll"><table id="sens"></table></div></section>
+<section><h2>เปรียบเทียบที่บันทึกไว้ (สูงสุด 8)</h2><div class="scroll"><table id="cmp"></table></div><div id="chart"></div></section>
+<details><summary>สูตร สมมติฐาน และข้อจำกัด</summary>
+<p>รายได้ต่อเดือน = ผู้ใช้แบบไม่มีโฆษณา × ราคา + ผู้ใช้แบบมีโฆษณา × (ราคา + รายได้โฆษณาต่อคน)</p>
+<p>สัดส่วนลูกค้าที่เปลี่ยนใจ = ความอ่อนไหว × % การเปลี่ยนราคา (จำกัดไว้ที่ −100% ถึง 100%) เมื่อขึ้นราคาแบบไม่มีโฆษณา บางส่วนย้ายไปแบบมีโฆษณา ที่เหลือยกเลิก เมื่อลดราคาจะได้ลูกค้าเพิ่มตามสัดส่วนเดียวกัน</p>
+<p><b>จากงานวิจัย:</b> ราคาตั้งต้น (ปลายปี 2025) และตารางรายได้ <b>สมมติเพิ่มเอง ไม่ใช่ผลวิจัย:</b> ความอ่อนไหว สัดส่วนแพ็กเกจ การย้ายแพ็กเกจ และรายได้โฆษณา</p>
+<p>ไม่รวมแพ็กเกจ Premium, Bundle, การแชร์บัญชี คอนเทนต์ และคู่แข่ง ใช้เพื่อคิดแบบ “ถ้า…แล้ว…” ไม่ใช่พยากรณ์ และไม่ได้พิสูจน์ความเป็นเหตุเป็นผล</p></details>
+</div>
+<p class="m">ผู้พัฒนา: <span id="dev">สิริยากร มหาวรรณศรี รหัสนักศึกษา 671610419</span> · ECON408 งานวิจัย: การเปรียบเทียบกลยุทธ์ราคาค่าสมาชิกของ Netflix และ Disney+ กับแนวโน้มการเติบโตของรายได้</p>
+</main>
+<script>
+const P={n:{pn:17.99,pa:7.99},d:{pn:18.99,pa:11.99}};
+const F=[["pn","ราคาแบบไม่มีโฆษณา ($/เดือน)",1,40,.01],["pa","ราคาแบบมีโฆษณา ($/เดือน)",1,30,.01],["e","ความอ่อนไหวต่อราคา*",0,2,.1],["s","ลูกค้าที่ใช้แบบมีโฆษณาตอนนี้ (%)*",0,100,5],["d","คนที่หนีราคาแล้วย้ายไปแบบมีโฆษณา (%)*",0,100,5],["ad","รายได้โฆษณาต่อคน ($/เดือน)*",0,10,.5]];
+const DEF={e:.5,s:30,d:50,ad:3};
+const $=i=>document.getElementById(i);
+function calc(v,base){
+ const n=100-v.s,a=v.s,cl=x=>Math.max(-1,Math.min(1,x));
+ const ln=cl(v.e*(v.pn/base.pn-1)),la=cl(v.e*(v.pa/base.pa-1));
+ const down=n*Math.max(ln,0)*v.d/100,N=n*(1-ln),A=a*(1-la)+down;
+ const r0=n*base.pn+a*(base.pa+v.ad),r=N*v.pn+A*(v.pa+v.ad),full=n*v.pn+a*(v.pa+v.ad);
+ return{r0,r,chg:(r/r0-1)*100,N,A,total:N+A,even:(1-r0/full)*100}}
+$("inputs").innerHTML=F.map(([k,t,a,b,c])=>`<label for="${k}">${t}<output id="o_${k}"></output></label><input type="range" id="${k}" min="${a}" max="${b}" step="${c}">`).join("")+'<p class="m">* เป็นสมมติฐานที่ปรับได้ ความอ่อนไหว 0.5 หมายถึง ราคาขึ้น 10% ลูกค้าเปลี่ยนใจ 5%</p>';
+const read=()=>Object.fromEntries(F.map(([k])=>[k,+$(k).value]));
+const pct=x=>(x>=0?"+":"")+x.toFixed(1)+"%";
+let last,saved=[];
+function labels(){F.forEach(([k])=>$("o_"+k).textContent=$(k).value)}
+function run(){
+ labels();const v=read(),b=P[$("co").value],o=calc(v,b),c=o.chg>0.05?"good":o.chg<-0.05?"bad":"";
+ last={v,o,name:$("co").value=="n"?"Netflix":"Disney+"};
+ const word=c=="good"?"รายได้เพิ่มขึ้น":c=="bad"?"รายได้ลดลง":"รายได้แทบไม่เปลี่ยน";
+ const even=o.even>0.05?`ถ้าทุกแพ็กเกจเสียลูกค้าเท่ากันและไม่มีใครย้าย เสียได้ไม่เกิน <b>${o.even.toFixed(1)}%</b> รายได้จึงไม่ลด`:o.even<-0.05?`ต้องได้ลูกค้าเพิ่มอย่างน้อย <b>${(o.r0/(o.r0*100/(100-o.even))*100-100).toFixed(1)}%</b> รายได้จึงเท่าเดิม`:"ลองเลื่อนราคาเพื่อดูจุดคุ้มทุน";
+ $("res").innerHTML=`<div class="big ${c}">${pct(o.chg)}</div><b class="${c}">${word}</b>
+ <p>จากลูกค้าเดิม 100 คน จะเหลือ <b>${o.total.toFixed(1)}</b> คน (ไม่มีโฆษณา ${o.N.toFixed(1)} / มีโฆษณา ${o.A.toFixed(1)})<br>รายได้ต่อเดือน $${o.r0.toFixed(0)} → <b>$${o.r.toFixed(0)}</b></p><p>${even}</p>`;
+ $("sens").innerHTML="<tr><th>ความอ่อนไหว</th><th>ลูกค้าเหลือ</th><th>รายได้เปลี่ยน</th></tr>"+[0,.25,.5,1,1.5,2].map(e=>{const x=calc({...v,e},b);return`<tr><td>${e}</td><td>${x.total.toFixed(1)}</td><td class="${x.chg<0?"bad":"good"}">${pct(x.chg)}</td></tr>`}).join("")}
+function table(){$("cmp").innerHTML=saved.length?"<tr><th>บริษัท</th><th>ไม่มีโฆษณา</th><th>มีโฆษณา</th><th>อ่อนไหว</th><th>ลูกค้าเหลือ</th><th>รายได้เปลี่ยน</th></tr>"+saved.map((s,i)=>`<tr><td>${i+1}. ${s.name}</td><td>$${s.v.pn}</td><td>$${s.v.pa}</td><td>${s.v.e}</td><td>${s.o.total.toFixed(1)}</td><td>${pct(s.o.chg)}</td></tr>`).join(""):"<tr><td>ยังไม่มี กด “บันทึกสถานการณ์นี้” เพื่อเริ่มเปรียบเทียบ</td></tr>"}
+function chart(){if(!saved.length){$("chart").innerHTML="";return}
+const max=Math.max(1,...saved.map(s=>Math.abs(s.o.chg)));
+$("chart").innerHTML='<p><b>รายได้เปลี่ยน (%)</b> <span class="m">แท่งขึ้นคือเพิ่ม แท่งลงคือลด เลขใต้แท่งตรงกับตาราง</span></p><div class="vchart">'+saved.map((s,i)=>{const c=s.o.chg,h=Math.abs(c)/max*80;return`<div><span class="${c<0?"bad":"good"}">${pct(c)}</span><div class="plot"><i style="${c<0?"top":"bottom"}:50%;height:${h}px;background:var(--${c<0?"bad":"good"})"></i></div><span>${i+1}<br>${s.name}</span></div>`}).join("")+'</div>'}
+function reset(){const v={...P[$("co").value],...DEF};F.forEach(([k])=>$(k).value=v[k]);run()}
+$("run").onclick=run;$("reset").onclick=reset;$("co").onchange=reset;
+$("inputs").oninput=run;
+$("save").onclick=()=>{run();saved=[...saved,last].slice(-8);table();chart()};
+reset();table();
+const tab=x=>{$("research").hidden=x;$("sim").hidden=!x;$("t1").className=x?"":"go";$("t2").className=x?"go":""};$("t1").onclick=()=>tab(false);$("t2").onclick=()=>tab(true);
+</script></body></html>
